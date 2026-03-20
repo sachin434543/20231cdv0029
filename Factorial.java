@@ -9,6 +9,6 @@ public class Factorial {
             
             factorial *= i;
         }
-        System.out.printf("Factorial of %d = %d", num, factorial);
+        System.out.printf("Factorials of %d = %d", num, factorial);
     }
 }
